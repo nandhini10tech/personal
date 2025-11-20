@@ -1,2 +1,2 @@
-# Hannah-Personal-Portfolio
+# Nandhini-Personal-Portfolio
 Portfolio website using HTML and CSS
